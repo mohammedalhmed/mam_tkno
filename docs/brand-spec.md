@@ -54,5 +54,7 @@
 
 - `client/src/index.css`: توكنات الألوان، `@font-face`، وخلفية الـ hero.
 - `client/src/components/BrandMark.tsx`: الشعار الرسمي في الهيدر.
+- `client/src/components/Footer.tsx`: الشعار الأفقي الرسمي في التذييل.
+- `client/src/pages/ServiceCategory.tsx`: الشعار الأفقي الرسمي كمرساة بصرية في صفحات الخدمات.
 - `client/index.html`: favicon، Open Graph، Twitter، وJSON-LD.
 - `client/src/lib/seo.ts`: صورة العلامة في metadata الديناميكية.

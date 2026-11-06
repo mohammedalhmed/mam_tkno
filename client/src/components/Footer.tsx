@@ -21,6 +21,15 @@ export default function Footer() {
       <div className="container relative">
         <div className="footer-system__grid grid gap-12 border-b border-white/15 pb-14 lg:grid-cols-[1.35fr_.7fr_.9fr] lg:gap-16">
           <div className="footer-system__lead max-w-2xl">
+            <div className="footer-brand-lockup mb-8 w-fit border border-white/18 bg-white p-2 shadow-[6px_6px_0_#ff7a14]">
+              <img
+                src="/manus-storage/MAM_Horizontal_980b7971.svg"
+                alt="MAM-Tkno لخدمات الجرافيكس والبرمجة"
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-[min(17rem,72vw)]"
+              />
+            </div>
             <div className="mb-7 flex items-center gap-3">
               <span className="font-latin text-[10px] font-bold tracking-[.22em] text-[#06bed9]">NEXT / MOVE</span>
               <span className="h-px w-12 bg-[#06bed9]/60" />

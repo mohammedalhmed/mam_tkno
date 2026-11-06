@@ -54,6 +54,15 @@ export default function ServiceCategory({ category }: { category: ServiceCategor
               <MoveUpLeft className="h-4 w-4" aria-hidden="true" />
               العودة إلى الصفحة الرئيسية
             </a>
+            <div className="mt-8 w-fit border border-white/18 bg-white p-2 shadow-[6px_6px_0_#ff7a14]">
+              <img
+                src="/manus-storage/MAM_Horizontal_980b7971.svg"
+                alt="MAM-Tkno لخدمات الجرافيكس والبرمجة"
+                loading="eager"
+                decoding="async"
+                className="h-auto w-[min(18rem,78vw)]"
+              />
+            </div>
             <div className="mt-10 grid gap-10 lg:grid-cols-[.36fr_.64fr] lg:items-end">
               <div>
                 <span className="font-latin text-[10px] font-extrabold tracking-[.14em] text-[#06bed9]">{config.eyebrow}</span>
