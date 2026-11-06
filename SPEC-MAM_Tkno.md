@@ -89,5 +89,6 @@ pnpm run test:visual
 - `docs/UX-CONTENT-MODEL.md`
 - `docs/TECHNICAL-ARCHITECTURE.md`
 - `docs/DEVELOPMENT-ROADMAP.md`
+- `docs/brand-spec.md`
 - `docs/diagrams/product-flow.mmd`
 - `docs/diagrams/data-flow.mmd`

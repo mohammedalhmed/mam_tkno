@@ -25,7 +25,7 @@ export const serviceCategories: Record<ServiceCategoryKey, ServiceCategory> = {
     eyebrow: 'DEVELOPMENT / 01',
     title: 'البرمجة والحلول التقنية',
     description: 'نبني منتجات رقمية واضحة البنية، من المتاجر والمواقع إلى التطبيقات والأنظمة التي تحتاجها العمليات اليومية.',
-    accent: '#16d5df',
+    accent: '#06bed9',
     services: [
       {
         id: 'web-commerce',
@@ -88,7 +88,7 @@ export const serviceCategories: Record<ServiceCategoryKey, ServiceCategory> = {
     eyebrow: 'GRAPHICS / 02',
     title: 'الجرافيكس والتصميم',
     description: 'نصمم لغة بصرية تجعل العلامة مفهومة، متماسكة، وقابلة للتطبيق عبر الشاشة والمطبوعات.',
-    accent: '#ff7a0a',
+    accent: '#ff7a14',
     services: [
       {
         id: 'brand-identity',

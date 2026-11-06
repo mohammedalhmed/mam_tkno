@@ -213,14 +213,14 @@ export default function WebsiteTypes() {
   };
 
   return (
-    <section id="website-types" className="website-types relative overflow-hidden border-y border-white/10 bg-[#061437] py-20 text-white sm:py-28" aria-labelledby="website-types-title">
+    <section id="website-types" className="website-types relative overflow-hidden border-y border-white/10 bg-[#07154a] py-20 text-white sm:py-28" aria-labelledby="website-types-title">
       <div className="canva-page-grid pointer-events-none absolute inset-0 opacity-55" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-40 top-16 h-96 w-96 rounded-full bg-[#16d5df]/10 blur-3xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-40 top-16 h-96 w-96 rounded-full bg-[#06bed9]/10 blur-3xl" aria-hidden="true" />
       <div className="container relative">
         <header className="website-types__header grid gap-8 border-b border-white/14 pb-10 lg:grid-cols-[.72fr_1.28fr] lg:items-end lg:gap-16">
           <div>
             <span className="canva-chip">03 / WEBSITE MAP</span>
-            <p className="mt-4 text-sm font-bold text-[#83cfff]">مخطط واضح قبل أن نبدأ بناء الموقع</p>
+            <p className="mt-4 text-sm font-bold text-[#dce5f0]">مخطط واضح قبل أن نبدأ بناء الموقع</p>
           </div>
           <div>
             <h2 id="website-types-title" className="max-w-4xl font-display text-4xl font-[750] leading-[1.1] tracking-[-.045em] text-white sm:text-5xl lg:text-6xl">اختر نوع الموقع، ثم ابنِ brief مشروعك.</h2>

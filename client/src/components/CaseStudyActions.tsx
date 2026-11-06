@@ -32,8 +32,8 @@ export default function CaseStudyActions({ study }: { study: CaseStudy }) {
 
   return (
     <div className="flex flex-wrap gap-3" aria-label="إجراءات دراسة الحالة">
-      <button type="button" onClick={handleShare} className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-white/20 px-4 text-sm font-extrabold text-white transition-all hover:-translate-y-0.5 hover:border-[#16d5df] hover:bg-[#16d5df]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16d5df]">
-        {copied ? <Check className="h-4 w-4 text-[#c8ff2b]" aria-hidden="true" /> : <Share2 className="h-4 w-4 text-[#16d5df]" aria-hidden="true" />}
+      <button type="button" onClick={handleShare} className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-white/20 px-4 text-sm font-extrabold text-white transition-all hover:-translate-y-0.5 hover:border-[#06bed9] hover:bg-[#06bed9]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9]">
+        {copied ? <Check className="h-4 w-4 text-[#c8ff2b]" aria-hidden="true" /> : <Share2 className="h-4 w-4 text-[#06bed9]" aria-hidden="true" />}
         {copied ? 'تم نسخ الرابط' : 'مشاركة المشروع'}
         {copied && <Copy className="h-3.5 w-3.5 text-[#c8ff2b]" aria-hidden="true" />}
       </button>

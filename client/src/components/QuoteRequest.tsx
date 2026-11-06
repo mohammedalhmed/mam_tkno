@@ -77,7 +77,7 @@ function categoryLabel(category: ProjectCategory) {
 }
 
 function fieldClass(hasError = false) {
-  return `mt-2 w-full rounded-none border bg-white/[.045] px-4 py-3 text-[0.95rem] text-white outline-none transition-colors placeholder:text-white/28 focus:border-[#16d5df] focus:bg-white/[.085] focus:ring-2 focus:ring-[#16d5df]/20 ${hasError ? 'border-red-300/90' : 'border-white/16'}`;
+  return `mt-2 w-full rounded-none border bg-white/[.045] px-4 py-3 text-[0.95rem] text-white outline-none transition-colors placeholder:text-white/28 focus:border-[#06bed9] focus:bg-white/[.085] focus:ring-2 focus:ring-[#06bed9]/20 ${hasError ? 'border-red-300/90' : 'border-white/16'}`;
 }
 
 function ErrorMessage({ id, message }: { id: string; message?: string }) {
@@ -230,14 +230,14 @@ export default function QuoteRequest() {
       : 'هل لديك رابط حالي نراجعه؟';
 
   return (
-    <div className="border border-white/16 bg-[#061437]/92 p-5 shadow-[12px_12px_0_rgba(22,213,223,.12)] backdrop-blur-sm sm:p-7">
+    <div className="border border-white/16 bg-[#07154a]/92 p-5 shadow-[12px_12px_0_rgba(22,213,223,.12)] backdrop-blur-sm sm:p-7">
       <div className="mb-7 flex items-start justify-between gap-4 border-b border-white/12 pb-5">
         <div>
-          <p className="font-latin text-[10px] font-extrabold tracking-[.15em] text-[#16d5df]">MAM_TKNO / PROJECT BRIEF</p>
+          <p className="font-latin text-[10px] font-extrabold tracking-[.15em] text-[#06bed9]">MAM_TKNO / PROJECT BRIEF</p>
           <h3 className="mt-3 font-display text-2xl font-bold leading-tight text-white">لنحدّد نقطة البداية.</h3>
           <p className="mt-2 text-xs leading-6 text-white/45">احفظ ما كتبته داخل هذه الجلسة، ثم أرسل الملخص بالطريقة التي تناسبك.</p>
         </div>
-        <span className="font-latin shrink-0 border border-[#16d5df]/30 px-2.5 py-1.5 text-xs font-bold text-[#16d5df]">0{step} / 04</span>
+        <span className="font-latin shrink-0 border border-[#06bed9]/30 px-2.5 py-1.5 text-xs font-bold text-[#06bed9]">0{step} / 04</span>
       </div>
 
       <ol className="mb-8 grid grid-cols-4 gap-1" aria-label="مراحل طلب عرض السعر">
@@ -246,8 +246,8 @@ export default function QuoteRequest() {
           const isComplete = item.number < step;
           return (
             <li key={item.number} className="min-w-0">
-              <div className={`h-1.5 transition-colors ${isComplete || isActive ? 'bg-[#16d5df]' : 'bg-white/12'}`} />
-              <p className={`mt-2 truncate text-[0.68rem] font-bold sm:text-xs ${isActive ? 'text-[#16d5df]' : 'text-white/42'}`}>{item.label}</p>
+              <div className={`h-1.5 transition-colors ${isComplete || isActive ? 'bg-[#06bed9]' : 'bg-white/12'}`} />
+              <p className={`mt-2 truncate text-[0.68rem] font-bold sm:text-xs ${isActive ? 'text-[#06bed9]' : 'text-white/42'}`}>{item.label}</p>
               <span className="hidden text-[0.65rem] text-white/25 sm:block">{item.note}</span>
             </li>
           );
@@ -259,8 +259,8 @@ export default function QuoteRequest() {
           <p id="quote-category-title" className="text-sm font-bold text-white/82">أي مسار يناسبك الآن؟</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-3">
             {([
-              { key: 'technology' as const, label: 'البرمجة والحلول التقنية', code: 'DEV / 06 SERVICES', accent: '#16d5df' },
-              { key: 'design' as const, label: 'الجرافيكس والتصميم', code: 'GRAPHICS / 03 SERVICES', accent: '#83cfff' },
+              { key: 'technology' as const, label: 'البرمجة والحلول التقنية', code: 'DEV / 06 SERVICES', accent: '#06bed9' },
+              { key: 'design' as const, label: 'الجرافيكس والتصميم', code: 'GRAPHICS / 03 SERVICES', accent: '#dce5f0' },
               { key: 'unsure' as const, label: 'أحتاج توجيهًا', code: 'DISCOVERY / OPEN', accent: '#ffffff' },
             ]).map((option) => {
               const selected = form.category === option.key;
@@ -269,7 +269,7 @@ export default function QuoteRequest() {
                   key={option.key}
                   type="button"
                   onClick={() => updateCategory(option.key)}
-                  className={`group min-h-32 border p-4 text-right transition-all duration-200 hover:-translate-y-1 hover:bg-white/[.08] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16d5df] ${selected ? 'border-[#16d5df] bg-[#16d5df]/10 shadow-[0_0_0_1px_rgba(22,213,223,.25),0_0_30px_rgba(22,213,223,.12)]' : 'border-white/15 bg-white/[.025]'}`}
+                  className={`group min-h-32 border p-4 text-right transition-all duration-200 hover:-translate-y-1 hover:bg-white/[.08] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9] ${selected ? 'border-[#06bed9] bg-[#06bed9]/10 shadow-[0_0_0_1px_rgba(22,213,223,.25),0_0_30px_rgba(22,213,223,.12)]' : 'border-white/15 bg-white/[.025]'}`}
                   aria-pressed={selected}
                 >
                   <span className="block text-[0.65rem] font-bold" style={{ color: option.accent }}>{option.code}</span>
@@ -295,8 +295,8 @@ export default function QuoteRequest() {
           </div>
 
           {form.serviceId && (
-            <div className="border-r-2 border-[#16d5df] bg-[#16d5df]/[.06] p-4 text-sm leading-7 text-white/65">
-              <p className="font-bold text-[#16d5df]">{selectedService?.title}</p>
+            <div className="border-r-2 border-[#06bed9] bg-[#06bed9]/[.06] p-4 text-sm leading-7 text-white/65">
+              <p className="font-bold text-[#06bed9]">{selectedService?.title}</p>
               <p className="mt-1">{selectedService?.summary}</p>
             </div>
           )}
@@ -389,8 +389,8 @@ export default function QuoteRequest() {
 
       {step === 4 && (
         <div className="quote-summary">
-          <div className="quote-summary__notice flex items-start gap-3 border-r-2 border-[#16d5df] bg-[#16d5df]/[.06] p-4 text-sm leading-7 text-white/72">
-            <ClipboardList className="mt-1 h-5 w-5 shrink-0 text-[#16d5df]" />
+          <div className="quote-summary__notice flex items-start gap-3 border-r-2 border-[#06bed9] bg-[#06bed9]/[.06] p-4 text-sm leading-7 text-white/72">
+            <ClipboardList className="mt-1 h-5 w-5 shrink-0 text-[#06bed9]" />
             <p>راجع التفاصيل قبل تجهيز الرسالة. لن تُرسل البيانات إلى خادم؛ ستجهز لك رسالة منظمة لتراجعها ثم ترسلها عبر واتساب أو البريد.</p>
           </div>
           <dl className="quote-summary__list mt-5 divide-y divide-white/10 border border-white/12 bg-white/[.025]">
@@ -405,7 +405,7 @@ export default function QuoteRequest() {
 
       <div className="mt-7 flex flex-col-reverse gap-3 border-t border-white/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
         {step > 1 ? (
-          <button type="button" onClick={goBack} className="inline-flex min-h-12 items-center justify-center gap-2 border border-white/18 px-5 text-sm font-bold text-white/72 transition-colors hover:border-white/35 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16d5df]">
+          <button type="button" onClick={goBack} className="inline-flex min-h-12 items-center justify-center gap-2 border border-white/18 px-5 text-sm font-bold text-white/72 transition-colors hover:border-white/35 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9]">
             <ArrowRight className="h-4 w-4" /> العودة
           </button>
         ) : <span className="hidden sm:block" />}
@@ -431,10 +431,10 @@ export default function QuoteRequest() {
       )}
 
       {submissionState === 'ready' && mailtoHref && (
-        <div className="quote-alert quote-alert--success mt-5 flex items-start gap-3 border border-[#16d5df]/45 bg-[#16d5df]/10 p-4 text-sm leading-7 text-white/80" role="status" aria-live="polite">
-          <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#16d5df]" />
+        <div className="quote-alert quote-alert--success mt-5 flex items-start gap-3 border border-[#06bed9]/45 bg-[#06bed9]/10 p-4 text-sm leading-7 text-white/80" role="status" aria-live="polite">
+          <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#06bed9]" />
           <p>
-            تم تجهيز الطلب بنجاح. <a href={mailtoHref} className="font-bold text-[#16d5df] underline decoration-[#16d5df]/50 underline-offset-4"><Mail className="mb-0.5 mr-1 inline h-4 w-4" />افتح برنامج البريد لإرساله</a>.
+            تم تجهيز الطلب بنجاح. <a href={mailtoHref} className="font-bold text-[#06bed9] underline decoration-[#06bed9]/50 underline-offset-4"><Mail className="mb-0.5 mr-1 inline h-4 w-4" />افتح برنامج البريد لإرساله</a>.
             {whatsappHref && <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="mr-3 inline-flex items-center gap-1 font-bold text-[#c8ff2b] underline decoration-[#c8ff2b]/50 underline-offset-4"><MessageCircle className="h-4 w-4" />أرسل عبر واتساب</a>}
           </p>
         </div>

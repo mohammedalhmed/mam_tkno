@@ -69,7 +69,7 @@ export default function CanvaShowcase() {
         <header className="canva-showcase__header">
           <div>
             <span className="canva-chip">04 / CANVA WORK</span>
-            <p className="mt-4 text-sm font-bold text-[#83cfff]">معرض التصاميم البصرية</p>
+            <p className="mt-4 text-sm font-bold text-[#dce5f0]">معرض التصاميم البصرية</p>
           </div>
           <div>
             <h2 id="canva-designs-title">تصاميم تُعرض كما صُممت.</h2>

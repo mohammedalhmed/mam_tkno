@@ -27,8 +27,8 @@
 ## Screenshots
 
 <p>
-  <img src="docs/screenshots/home-desktop.png" width="67%" alt="MAM_Tkno desktop homepage" />
-  <img src="docs/screenshots/home-mobile.png" width="27%" alt="MAM_Tkno mobile homepage" />
+  <img src="/manus-storage/home-desktop_4c96b03a.png" width="67%" alt="MAM_Tkno desktop homepage" />
+  <img src="/manus-storage/home-mobile_44bb0c7f.png" width="27%" alt="MAM_Tkno mobile homepage" />
 </p>
 
 ## Portfolio Proof
@@ -80,6 +80,7 @@ flowchart LR
 | `docs/UX-CONTENT-MODEL.md` | رحلة المستخدم، بنية المحتوى، والاقتراحات |
 | `docs/TECHNICAL-ARCHITECTURE.md` | العمارة، البيانات، الحالات، والحدود التقنية |
 | `docs/DEVELOPMENT-ROADMAP.md` | مراحل التطوير والأولويات ومخاطر التنفيذ |
+| `docs/brand-spec.md` | لوحة ألوان MAM-Tkno R02، الخطوط، الشعارات، وأصول الاستخدام الرقمي |
 | `docs/diagrams/*.mmd` | مخططات Mermaid قابلة للتعديل |
 | `SPEC-MAM_Tkno.md` | المواصفة التنفيذية المرتبطة بالكود |
 | `project_research.md` | سجل البحث السابق عن المشاريع والروابط العامة |

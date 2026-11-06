@@ -69,7 +69,7 @@ export const websiteTypes: WebsiteType[] = [
     planningQuestions: ['من الجمهور الأساسي؟', 'ما الإجراء الرئيسي المطلوب من الزائر؟', 'ما الصفحات والمحتوى المتاح؟', 'هل توجد أنظمة أو لغات يجب دعمها؟'],
     sources: ['https://developers.google.com/search/docs/fundamentals/seo-starter-guide', 'https://www.w3.org/WAI/standards-guidelines/wcag/'],
     suggestionKeywords: ['شركة', 'شركات', 'مؤسسة', 'خدمات', 'استشارات', 'وكالة', 'corporate', 'company', 'business', 'services', 'agency', 'consulting'],
-    accent: '#16d5df',
+    accent: '#06bed9',
   },
   {
     id: 'ecommerce',
@@ -103,7 +103,7 @@ export const websiteTypes: WebsiteType[] = [
     planningQuestions: ['ما عدد الفئات والمنتجات والمتغيرات؟', 'ما مسار الدفع والشحن والإرجاع؟', 'ما المنصة والأنظمة المطلوب ربطها؟', 'ما الأسواق واللغات والعملات؟'],
     sources: ['https://baymard.com/learn/checkout-flow-ux-optimization', 'https://developers.google.com/search/docs/appearance/structured-data/product'],
     suggestionKeywords: ['متجر', 'متاجر', 'منتجات', 'تجارة إلكترونية', 'تجارة', 'بيع', 'سلة', 'شوبيفاي', 'ecommerce', 'e-commerce', 'shop', 'store', 'products', 'shopify'],
-    accent: '#83cfff',
+    accent: '#dce5f0',
   },
   {
     id: 'landing',
@@ -136,7 +136,7 @@ export const websiteTypes: WebsiteType[] = [
     planningQuestions: ['ما هدف الحملة الوحيد؟', 'من الجمهور ومصدر الزيارات؟', 'ما العرض والأصول المتاحة؟', 'كيف ستُقاس النتيجة؟'],
     sources: ['https://www.nngroup.com/articles/homepage-design-principles/', 'https://www.w3.org/WAI/tutorials/forms/labels/'],
     suggestionKeywords: ['حملة', 'حملات', 'إعلان', 'إعلانات', 'هبوط', 'إطلاق', 'تسجيل', 'lead', 'landing', 'campaign', 'launch', 'marketing', 'advertising'],
-    accent: '#ff7a0a',
+    accent: '#ff7a14',
   },
   {
     id: 'portfolio',

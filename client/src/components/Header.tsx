@@ -91,13 +91,13 @@ export default function Header() {
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
-          <div className={`mx-auto max-w-7xl border transition-all duration-200 ${scrolled ? 'border-white/15 bg-[#061437]/96 shadow-[0_14px_42px_rgba(0,7,30,.34)] backdrop-blur-xl' : 'border-white/10 bg-[#061437]/84 backdrop-blur-md'}`}>
+          <div className={`mx-auto max-w-7xl border transition-all duration-200 ${scrolled ? 'border-white/15 bg-[#07154a]/96 shadow-[0_14px_42px_rgba(0,7,30,.34)] backdrop-blur-xl' : 'border-white/10 bg-[#07154a]/84 backdrop-blur-md'}`}>
           <div className="relative flex min-h-[4.4rem] items-center gap-3 px-3 sm:px-5">
             <a href="/#home" className="group flex min-w-0 flex-1 items-center gap-3 lg:flex-none" aria-label="العودة إلى بداية موقع MAM_Tkno">
               <BrandMark size="sm" eager />
               <span className="min-w-0">
                 <strong className="block truncate font-display text-base font-bold tracking-[-.035em] text-white sm:text-lg">MAM_Tkno التقنية</strong>
-                <span className="font-latin mt-1 block text-[8px] font-extrabold tracking-[.13em] text-[#b8dcff]/70">PRODUCTS · DESIGN · SYSTEMS</span>
+                <span className="font-latin mt-1 block text-[8px] font-extrabold tracking-[.13em] text-[#dce5f0]/70">PRODUCTS · DESIGN · SYSTEMS</span>
               </span>
             </a>
 
@@ -116,7 +116,7 @@ export default function Header() {
                       >
                         {item.label}
                         <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${isServicesOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
-                        {isActive && <span className="absolute inset-x-3 bottom-0 h-0.5 bg-[#16d5df]" />}
+                        {isActive && <span className="absolute inset-x-3 bottom-0 h-0.5 bg-[#06bed9]" />}
                       </button>
 
                       {isServicesOpen && (
@@ -124,16 +124,16 @@ export default function Header() {
                           <div className="grid gap-2 sm:grid-cols-2">
                             {serviceGroups.map((group) => (
                               <a key={group.code} href={group.href} className="focus-card border border-white/12 bg-white/[.055] p-5" role="menuitem" onClick={() => setIsServicesOpen(false)}>
-                                <span className="text-xs font-bold text-[#83cfff]">{group.code}</span>
+                                <span className="text-xs font-bold text-[#dce5f0]">{group.code}</span>
                                 <strong className="mt-3 block font-display text-lg font-bold text-white">{group.title}</strong>
                                 <span className="mt-2 block text-sm leading-7 text-white/64">{group.description}</span>
-                                <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold text-[#16d5df]">استكشف الخدمات <ArrowUpLeft className="h-4 w-4" /></span>
+                                <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold text-[#06bed9]">استكشف الخدمات <ArrowUpLeft className="h-4 w-4" /></span>
                               </a>
                             ))}
                           </div>
-                          <a href="/#contact" className="mt-3 flex min-h-12 items-center justify-between bg-[#16d5df] px-4 text-sm font-bold text-[#061437]" onClick={() => setIsServicesOpen(false)}>
+                          <a href="/#contact" className="mt-3 flex min-h-12 items-center justify-between bg-[#06bed9] px-4 text-sm font-bold text-[#07154a]" onClick={() => setIsServicesOpen(false)}>
                             ابدأ طلب مشروعك
-                            <ArrowUpLeft className="h-4 w-4 text-[#16d5df]" aria-hidden="true" />
+                            <ArrowUpLeft className="h-4 w-4 text-[#06bed9]" aria-hidden="true" />
                           </a>
                         </div>
                       )}
@@ -144,7 +144,7 @@ export default function Header() {
                 return (
                   <a key={item.id} href={item.href} className={`relative flex min-h-11 items-center px-3 text-sm font-bold transition-colors ${isActive ? 'text-white' : 'text-white/62 hover:text-white'}`}>
                     {item.label}
-                    {isActive && <span className="absolute inset-x-3 bottom-0 h-0.5 bg-[#16d5df]" />}
+                    {isActive && <span className="absolute inset-x-3 bottom-0 h-0.5 bg-[#06bed9]" />}
                   </a>
                 );
               })}
@@ -161,7 +161,7 @@ export default function Header() {
                 {theme === 'dark' ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
                 <span className="sr-only">{theme === 'dark' ? 'الوضع الفاتح' : 'الوضع الداكن'}</span>
               </button>
-              <a href="/#contact" className="hidden min-h-11 items-center gap-2 rounded-[.8rem] bg-[#16d5df] px-4 text-sm font-bold text-[#061437] shadow-[3px_3px_0_#285fbe] transition-transform duration-200 hover:-translate-y-0.5 sm:inline-flex">
+              <a href="/#contact" className="hidden min-h-11 items-center gap-2 rounded-[.8rem] bg-[#06bed9] px-4 text-sm font-bold text-[#07154a] shadow-[3px_3px_0_#0758b5] transition-transform duration-200 hover:-translate-y-0.5 sm:inline-flex">
                 اطلب عرضًا
                 <ArrowUpLeft className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -179,7 +179,7 @@ export default function Header() {
             </div>
 
             <span className="absolute inset-x-0 bottom-0 h-0.5 bg-white/8" aria-hidden="true">
-              <span className="block h-full bg-[#16d5df] transition-transform duration-150" style={{ transform: `scaleX(${scrollProgress / 100})`, transformOrigin: 'right center' }} />
+              <span className="block h-full bg-[#06bed9] transition-transform duration-150" style={{ transform: `scaleX(${scrollProgress / 100})`, transformOrigin: 'right center' }} />
             </span>
           </div>
         </div>
@@ -191,7 +191,7 @@ export default function Header() {
           <nav className="mobile-navigation__panel relative ml-auto flex h-full w-[min(92vw,30rem)] flex-col overflow-y-auto border-l border-white/12 bg-[#071a43] p-5 shadow-[-24px_0_70px_rgba(0,7,30,.42)]" aria-label="قائمة الجوال">
             <div className="mobile-navigation__header flex items-start justify-between gap-4 border-b border-white/12 pb-5">
               <div>
-                <span className="text-xs font-bold text-[#83cfff]">MAM_TKNO / NAVIGATION</span>
+                <span className="text-xs font-bold text-[#dce5f0]">MAM_TKNO / NAVIGATION</span>
                 <p className="mt-2 font-display text-2xl font-bold text-white">أين تريد أن نبدأ؟</p>
               </div>
               <button type="button" className="mobile-navigation__close flex h-10 w-10 shrink-0 items-center justify-center border border-white/16 bg-white/[.07] text-white" onClick={closeMobileMenu} aria-label="إغلاق القائمة">
@@ -202,7 +202,7 @@ export default function Header() {
               {navItems.map((item, index) => (
                 <a key={item.id} href={item.href} className={`flex min-h-14 items-center justify-between border-b border-white/10 px-2 text-base font-bold ${activeSection === item.id ? 'text-white' : 'text-white/62'}`} onClick={closeMobileMenu}>
                   <span>{item.label}</span>
-                  <span className="font-latin text-[10px] font-extrabold text-[#83cfff]">0{index + 1}</span>
+                  <span className="font-latin text-[10px] font-extrabold text-[#dce5f0]">0{index + 1}</span>
                 </a>
               ))}
             </div>
@@ -222,14 +222,14 @@ export default function Header() {
             <div className="mt-6 grid gap-2">
               {serviceGroups.map((group) => (
                 <a key={group.code} href={group.href} className="border border-white/12 bg-white/[.055] p-4" onClick={closeMobileMenu}>
-                  <span className="text-xs font-bold text-[#83cfff]">{group.code}</span>
+                  <span className="text-xs font-bold text-[#dce5f0]">{group.code}</span>
                   <strong className="mt-2 block font-display text-base text-white">{group.title}</strong>
                 </a>
               ))}
             </div>
-            <a href="/#contact" className="mt-auto flex min-h-14 items-center justify-between bg-[#16d5df] px-4 font-bold text-[#061437]" onClick={closeMobileMenu}>
+            <a href="/#contact" className="mt-auto flex min-h-14 items-center justify-between bg-[#06bed9] px-4 font-bold text-[#07154a]" onClick={closeMobileMenu}>
               ابدأ طلبك
-              <ArrowUpLeft className="h-5 w-5 text-[#16d5df]" />
+              <ArrowUpLeft className="h-5 w-5 text-[#06bed9]" />
             </a>
           </nav>
         </div>

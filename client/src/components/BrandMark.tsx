@@ -16,17 +16,17 @@ export default function BrandMark({ size = 'md', className = '', eager = false, 
     <span className={`group/mark relative isolate block shrink-0 ${sizeClasses[size]} ${className}`} aria-hidden="true">
       <span
         className={`absolute -inset-1.5 rounded-full border transition-transform duration-200 group-hover/mark:scale-105 ${
-          onDark ? 'border-[#16d5df]/60 bg-[#16d5df]/10 shadow-[0_0_0_4px_rgba(22,213,223,.06)]' : 'border-[#2145a8]/25 bg-[#16d5df]/12 shadow-[0_0_0_4px_rgba(22,213,223,.08)]'
+          onDark ? 'border-[#06BED9]/60 bg-[#06BED9]/10 shadow-[0_0_0_4px_rgba(6,190,217,.06)]' : 'border-[#0758B5]/25 bg-[#06BED9]/12 shadow-[0_0_0_4px_rgba(6,190,217,.08)]'
         }`}
       />
       <img
-        src="/manus-storage/mahmoud-brand-logo_4a650db3.jpg"
-        alt="شعار MAM_Tkno لوكالة تقنية وتصميمية للمنتجات الرقمية"
+        src="/manus-storage/MAM_Original_e1dac4af.jpg"
+        alt="شعار MAM-Tkno لخدمات الجرافيكس والبرمجة"
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
-        className="relative h-full w-full rounded-full bg-white object-cover p-[2px] shadow-[0_8px_24px_rgba(7,22,79,.22)] transition-transform duration-200 group-hover/mark:-rotate-2"
+        className="relative h-full w-full rounded-full bg-white object-cover p-[2px] shadow-[0_8px_24px_rgba(7,21,74,.28)] transition-transform duration-200 group-hover/mark:-rotate-2"
       />
-      <span className="absolute -bottom-0.5 -left-0.5 h-3 w-3 rounded-full border-2 border-white bg-[#ff7a0a] shadow-[0_0_0_2px_rgba(7,22,79,.12)]" />
+      <span className="absolute -bottom-0.5 -left-0.5 h-3 w-3 rounded-full border-2 border-white bg-[#FF7A14] shadow-[0_0_0_2px_rgba(7,21,74,.12)]" />
     </span>
   );
 }

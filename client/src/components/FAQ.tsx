@@ -30,7 +30,7 @@ const questions = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="faq-system relative overflow-hidden border-y border-white/10 bg-[#061437] py-20 text-white sm:py-28" aria-labelledby="faq-title">
+    <section id="faq" className="faq-system relative overflow-hidden border-y border-white/10 bg-[#07154a] py-20 text-white sm:py-28" aria-labelledby="faq-title">
       <div className="canva-page-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden="true" />
       <div className="pointer-events-none absolute -right-32 top-8 h-80 w-80 rounded-full bg-[#1f63e8]/20 blur-3xl" aria-hidden="true" />
       <div className="container relative">
@@ -43,7 +43,7 @@ export default function FAQ() {
             <p className="mt-6 max-w-lg text-base leading-8 text-white/65 sm:text-lg">
               إجابات عملية تساعدك على معرفة ما سنحتاجه في البداية، وكيف يتحول النقاش الأول إلى نطاق عملي.
             </p>
-            <a href="#contact" className="mt-7 inline-flex min-h-11 items-center gap-2 border-b border-[#16d5df]/70 pb-1 text-sm font-bold text-[#16d5df] transition-colors hover:border-white hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16d5df]">
+            <a href="#contact" className="mt-7 inline-flex min-h-11 items-center gap-2 border-b border-[#06bed9]/70 pb-1 text-sm font-bold text-[#06bed9] transition-colors hover:border-white hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9]">
               ما زال لديك سؤال؟ تواصل معنا
               <ArrowUpLeft className="h-4 w-4" aria-hidden="true" />
             </a>
@@ -52,10 +52,10 @@ export default function FAQ() {
           <div className="faq-system__list border-t border-white/14">
             {questions.map((item, index) => (
               <details key={item.question} className="faq-card group" open={index === 0}>
-                <summary className="faq-card__summary flex min-h-20 cursor-pointer list-none items-center gap-4 py-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16d5df] focus-visible:ring-inset sm:gap-6">
-                  <span className="font-latin w-8 text-xs font-extrabold text-[#16d5df]/70">0{index + 1}</span>
+                <summary className="faq-card__summary flex min-h-20 cursor-pointer list-none items-center gap-4 py-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9] focus-visible:ring-inset sm:gap-6">
+                  <span className="font-latin w-8 text-xs font-extrabold text-[#06bed9]/70">0{index + 1}</span>
                   <span className="flex-1 font-display text-lg font-bold leading-8 text-white sm:text-xl">{item.question}</span>
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/18 bg-[#0b2459] text-[#16d5df] transition-transform duration-200 group-open:rotate-45"><Plus className="h-4 w-4" aria-hidden="true" /></span>
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/18 bg-[#0b2459] text-[#06bed9] transition-transform duration-200 group-open:rotate-45"><Plus className="h-4 w-4" aria-hidden="true" /></span>
                 </summary>
                 <p className="faq-card__answer mr-12 max-w-2xl pb-7 text-base leading-8 text-white/65 sm:mr-14">{item.answer}</p>
               </details>

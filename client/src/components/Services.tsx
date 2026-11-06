@@ -8,14 +8,14 @@ const categoryMeta = {
     index: '01',
     code: 'PRODUCT / SYSTEMS / GROWTH',
     prompt: 'لديك منتج أو عملية تحتاج إلى بناء تقني واضح؟',
-    accent: '#16d5df',
+    accent: '#06bed9',
   },
   design: {
     icon: Palette,
     index: '02',
     code: 'IDENTITY / CAMPAIGN / OBJECT',
     prompt: 'تحتاج حضورًا بصريًا يجعل علامتك أسهل في التذكر؟',
-    accent: '#83cfff',
+    accent: '#dce5f0',
   },
 } as const;
 
@@ -51,12 +51,12 @@ export default function Services() {
   return (
     <section ref={sectionRef} id="services" className="service-system relative overflow-hidden bg-[#071a43] py-20 text-white sm:py-28" aria-labelledby="services-title">
       <div className="canva-page-grid pointer-events-none absolute inset-0 opacity-80" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-40 top-1/3 h-80 w-80 rounded-full bg-[#16d5df]/10 blur-3xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-40 top-1/3 h-80 w-80 rounded-full bg-[#06bed9]/10 blur-3xl" aria-hidden="true" />
       <div className="container relative">
         <header className="service-system__header grid gap-8 border-b border-white/14 pb-10 lg:grid-cols-[.7fr_1.3fr] lg:items-end">
           <div>
             <span className="canva-chip">02 / SERVICE SYSTEM</span>
-            <p className="mt-4 text-sm font-bold text-[#83cfff]">ما الذي تحتاجه الآن؟</p>
+            <p className="mt-4 text-sm font-bold text-[#dce5f0]">ما الذي تحتاجه الآن؟</p>
           </div>
           <div>
             <h2 id="services-title" className="max-w-4xl font-display text-4xl font-[750] leading-[1.15] tracking-[-.045em] text-white sm:text-5xl lg:text-6xl">خدمات تبدأ من المشكلة، لا من قائمة المزايا.</h2>
@@ -83,7 +83,7 @@ export default function Services() {
                   <h3 id={`${category.key}-services-title`} className="mt-3 font-display text-3xl font-[750] leading-tight tracking-[-.035em] text-white sm:text-4xl">{category.title}</h3>
                   <p className="mt-5 text-base leading-8 text-white/66">{category.description}</p>
                   <p className="mt-7 border-r-2 pr-4 text-sm font-bold leading-7 text-white/88" style={{ borderColor: meta.accent }}>{meta.prompt}</p>
-                  <a href={`/services/${category.key}`} className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#16d5df] underline decoration-[#16d5df] decoration-2 underline-offset-8">
+                  <a href={`/services/${category.key}`} className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#06bed9] underline decoration-[#06bed9] decoration-2 underline-offset-8">
                     استكشف صفحة القسم
                     <ArrowUpLeft className="h-4 w-4" aria-hidden="true" />
                   </a>
@@ -114,7 +114,7 @@ export default function Services() {
                           ))}
                         </ul>
                       </div>
-                      <a href={`/?service=${service.id}#contact`} className="service-card__cta flex h-12 w-full items-center justify-center gap-2 border border-[#16d5df]/60 bg-[#16d5df] px-4 text-sm font-bold text-[#061437] transition-all hover:-translate-y-0.5 hover:bg-[#8cf3fa] sm:w-auto" aria-label={`طلب عرض سعر لخدمة ${service.title}`}>
+                      <a href={`/?service=${service.id}#contact`} className="service-card__cta flex h-12 w-full items-center justify-center gap-2 border border-[#06bed9]/60 bg-[#06bed9] px-4 text-sm font-bold text-[#07154a] transition-all hover:-translate-y-0.5 hover:bg-[#73e8f2] sm:w-auto" aria-label={`طلب عرض سعر لخدمة ${service.title}`}>
                         اطلب الخدمة
                         <ArrowUpLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" aria-hidden="true" />
                       </a>

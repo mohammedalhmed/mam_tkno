@@ -1,5 +1,5 @@
 export const SITE_URL = 'https://mahmoudfolio-izrbytxa.manus.space';
-export const BRAND_IMAGE = `${SITE_URL}/manus-storage/mahmoud-brand-logo_4a650db3.jpg`;
+export const BRAND_IMAGE = `${SITE_URL}/manus-storage/MAM_Original_e1dac4af.jpg`;
 
 export type PageMetadata = {
   title: string;
