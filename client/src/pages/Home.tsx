@@ -32,7 +32,7 @@ export default function Home() {
         <SectionRevealObserver />
       </Suspense>
       <Header />
-      <main className="relative z-10">
+      <main id="main-content" className="relative z-10" tabIndex={-1}>
         <Hero />
         <Services />
         <WebsiteTypes />

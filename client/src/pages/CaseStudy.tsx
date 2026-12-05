@@ -97,7 +97,7 @@ export default function CaseStudyPage() {
     return (
       <div className="site-shell case-study-page">
         <Header />
-        <main className="container flex min-h-[70vh] flex-col items-start justify-center py-24">
+          <main id="main-content" className="container flex min-h-[70vh] flex-col items-start justify-center py-24" tabIndex={-1}>
           <p className="section-number">CASE STUDY / 404</p>
           <h1 className="mt-5 max-w-2xl font-display text-4xl font-[750] leading-tight sm:text-6xl">لم نعثر على دراسة الحالة المطلوبة.</h1>
           <Link href="/#projects" className="ink-button mt-8">العودة إلى المشاريع <ArrowRight className="h-4 w-4" /></Link>
@@ -116,7 +116,7 @@ export default function CaseStudyPage() {
   return (
     <div className="site-shell case-study-page" style={themeStyle}>
       <Header />
-      <main>
+        <main id="main-content" tabIndex={-1}>
         <section className="case-study-hero relative overflow-hidden border-b border-white/10 bg-[#07154a] pb-16 pt-32 text-white md:pb-24 md:pt-44">
           <div className="canva-page-grid pointer-events-none absolute inset-0 opacity-80" aria-hidden="true" />
           <div className="pointer-events-none absolute -left-48 top-1/3 h-96 w-96 rounded-full bg-[var(--case-accent)]/10 blur-3xl" aria-hidden="true" />

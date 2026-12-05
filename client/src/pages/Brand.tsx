@@ -31,7 +31,7 @@ export default function Brand() {
   return (
     <div className="site-shell">
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <section className="relative overflow-hidden bg-[#07154a] pb-20 pt-36 text-white md:pb-28 md:pt-48">
           <img src="/manus-storage/MAM-Tkno_Desktop_Wallpaper_FullHD_1920x1080_de67406a.png" alt="خلفية الهوية الرقمية لـ MAM_Tkno" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20" aria-hidden="true" />
           <div className="canva-page-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden="true" />

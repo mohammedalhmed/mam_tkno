@@ -47,7 +47,7 @@ export default function ServiceCategory({ category }: { category: ServiceCategor
   return (
     <div className="site-shell">
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <section className="surface-ink relative overflow-hidden pb-16 pt-32 md:pb-24 md:pt-44">
           <div className="pointer-events-none absolute inset-0 tech-grid opacity-20" aria-hidden="true" />
           <div className="container relative">

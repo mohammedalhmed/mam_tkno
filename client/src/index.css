@@ -8752,3 +8752,77 @@ body.modal-open .website-types > .container {
   font-weight: 700;
   padding: 0.12rem 0.35rem;
 }
+
+
+/* Navigation usability pass: compact chrome, predictable anchors, and keyboard escape route. */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-150%);
+  transition: opacity 180ms ease-out, transform 180ms ease-out;
+}
+
+.skip-link:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.site-header {
+  will-change: transform, opacity;
+}
+
+section[id],
+#main-content,
+#service-contact {
+  scroll-margin-top: 6.25rem;
+}
+
+.scroll-top-button {
+  border-radius: 0.7rem 0.15rem 0.7rem 0.15rem;
+}
+
+.mobile-navigation {
+  overscroll-behavior: contain;
+}
+
+.mobile-navigation__panel a,
+.mobile-navigation__panel button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+@media (max-width: 767px) {
+  .site-header {
+    padding-top: max(0.55rem, env(safe-area-inset-top));
+  }
+
+  .site-header > div {
+    border-radius: 0.75rem 0.18rem 0.75rem 0.18rem;
+  }
+
+  .scroll-top-button {
+    bottom: calc(5.1rem + env(safe-area-inset-bottom));
+    left: 0.8rem;
+  }
+
+  section[id],
+  #main-content,
+  #service-contact {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .skip-link,
+  .scroll-top-button {
+    transition: none;
+  }
+}

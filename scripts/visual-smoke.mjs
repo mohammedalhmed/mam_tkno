@@ -100,6 +100,41 @@ async function main() {
         }
 
         if (route.name === 'home') {
+          const skipLink = page.locator('.skip-link');
+          if (await skipLink.count() !== 1 || await skipLink.getAttribute('href') !== '#main-content') {
+            throw new Error(`Skip link is missing or points to the wrong target at ${viewport.width}px.`);
+          }
+
+          const mobileMenuButton = page.locator('header button[aria-controls="mobile-navigation"]');
+          if (await mobileMenuButton.count() !== 1) {
+            throw new Error(`Mobile navigation trigger is missing at ${viewport.width}px.`);
+          }
+          await mobileMenuButton.click();
+          if (await page.locator('#mobile-navigation').count() !== 1 || await page.evaluate(() => document.body.style.overflow) !== 'hidden') {
+            throw new Error(`Mobile navigation did not lock the page behind it at ${viewport.width}px.`);
+          }
+          await page.keyboard.press('Escape');
+          if (await page.locator('#mobile-navigation').count() !== 0 || await page.evaluate(() => document.body.style.overflow) !== '') {
+            throw new Error(`Mobile navigation did not close cleanly with Escape at ${viewport.width}px.`);
+          }
+
+          await page.evaluate(() => window.scrollTo(0, 0));
+          await page.waitForTimeout(100);
+          await page.evaluate(() => window.scrollTo(0, 520));
+          await page.waitForTimeout(250);
+          const navigationState = await page.evaluate(() => ({
+            headerHidden: document.querySelector('header')?.className.includes('opacity-0') ?? false,
+            scrollTopVisible: Boolean(document.querySelector('.scroll-top-button')),
+          }));
+          if (!navigationState.headerHidden || !navigationState.scrollTopVisible) {
+            throw new Error(`Scroll navigation state did not update at ${viewport.width}px.`);
+          }
+          await page.locator('.scroll-top-button').click();
+          await page.waitForFunction(() => window.scrollY <= 12, null, { timeout: 1500 });
+          if (await page.evaluate(() => window.scrollY > 12)) {
+            throw new Error(`Scroll-to-top control did not return to the top at ${viewport.width}px.`);
+          }
+
           const firstServiceCard = page.locator('#services .service-card').first();
           await firstServiceCard.scrollIntoViewIfNeeded();
           await page.waitForTimeout(650);
