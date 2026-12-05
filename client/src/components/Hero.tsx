@@ -63,9 +63,14 @@ export default function Hero() {
             <figure ref={imageRef} className="hero-reference__image-frame hero-reference__image-frame--reveal">
               <div className="hero-reference__image-mask">
                 <img
-                  src="/manus-storage/mam-tkno-hero-tech-01_58bcbb7a.jpg"
+                  src="/manus-storage/public/mam-tkno-hero-tech-01_58bcbb7a_bcdf3194.webp"
                   alt="مشهد تقني يوضح واجهات متجر إلكتروني على حاسوب محمول وهاتف من خدمات MAM_Tkno"
+                  loading="eager"
+                  decoding="async"
                   fetchPriority="high"
+                  width="2176"
+                  height="1632"
+                  sizes="(min-width: 1024px) 48vw, 92vw"
                 />
                 <div className="hero-reference__image-overlay" aria-hidden="true" />
               </div>

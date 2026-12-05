@@ -28,7 +28,7 @@ export const projects: Project[] = [
     title: 'BellaBox',
     arabicTitle: 'بيلا بوكس',
     url: 'https://bellaboxksa.com/ar',
-    image: '/manus-storage/project-bellabox-editorial_03f367d9.png',
+    image: '/manus-storage/public/project-bellabox-editorial_03f367d9_db71fd02.webp',
     eyebrow: 'متجر سلة · تجميل وعناية',
     sourceTitle: 'متجر يوفر منتجات التجميل والعناية السعودية',
     description:
@@ -46,7 +46,7 @@ export const projects: Project[] = [
     title: 'NERFONA',
     arabicTitle: 'نيرفونا',
     url: 'https://nerfona.sa/',
-    image: '/manus-storage/project-nerfona-editorial_7f8384da.png',
+    image: '/manus-storage/public/project-nerfona-editorial_7f8384da_9ae3d300.webp',
     eyebrow: 'متجر سلة · عناية شخصية',
     sourceTitle: 'مفهوم جديد للعناية الشخصية',
     description:
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     title: 'ALTAJ PLUS',
     arabicTitle: 'التاج بلس للديكور',
     url: 'https://altaj-plus.com/',
-    image: '/manus-storage/project-altaj-editorial_8678083b.png',
+    image: '/manus-storage/public/project-altaj-editorial_8678083b_bd1b7343.webp',
     eyebrow: 'موقع خدمات · ديكور وتشطيب',
     sourceTitle: 'خبراء ورق الجدران والدهانات بالرياض',
     description:

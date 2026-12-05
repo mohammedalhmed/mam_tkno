@@ -59,7 +59,7 @@ export default function LiveProjectPreview({ project, className = '' }: LiveProj
                 <span className="h-2 w-2 rounded-full bg-[#06bed9]" aria-hidden="true" />
                 <span className="font-latin text-[10px] font-bold tracking-[.08em]">{domain}</span>
               </div>
-              <img src={project.image} alt={`لقطة تعريفية لمشروع ${project.arabicTitle}`} className="aspect-[16/10] w-full object-cover" />
+              <img src={project.image} alt={`لقطة تعريفية لمشروع ${project.arabicTitle}`} loading="lazy" decoding="async" width="1920" height="1080" sizes="(min-width: 1024px) 58vw, 100vw" className="aspect-[16/10] w-full object-cover" />
             </div>
             <p className="mt-3 text-xs leading-6 text-[#07154a]/52">هذه لقطة تعريفية من المشروع؛ التشغيل الفعلي يفتح من نطاق المشروع مباشرةً ليبقى التصفح آمنًا وسليمًا.</p>
           </div>

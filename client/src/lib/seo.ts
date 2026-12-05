@@ -1,5 +1,5 @@
 export const SITE_URL = 'https://mahmoudfolio-izrbytxa.manus.space';
-export const BRAND_IMAGE = `${SITE_URL}/manus-storage/MAM_Original_e1dac4af.jpg`;
+export const BRAND_IMAGE = `${SITE_URL}/manus-storage/public/MAM_Original_e1dac4af_7c48a069.webp`;
 
 export type PageMetadata = {
   title: string;

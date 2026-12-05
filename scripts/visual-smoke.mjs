@@ -88,6 +88,10 @@ async function main() {
           viewport: window.innerWidth,
           scrollWidth: document.documentElement.scrollWidth,
           bodyWidth: document.body.scrollWidth,
+          routeTransition: document.querySelector('.route-transition')?.classList.contains('route-transition') ?? false,
+          localRasterSources: Array.from(document.querySelectorAll('img[src*="/manus-storage/"]'))
+            .map((image) => image.getAttribute('src') ?? '')
+            .filter((src) => !src.endsWith('.svg') && !src.endsWith('.ttf')),
           serviceCards: document.querySelectorAll('#services .service-card').length,
           websiteTypeCards: document.querySelectorAll('#website-types .website-type-card').length,
           firstProjectImagePosition: document.querySelector('.project-media__image')
@@ -97,6 +101,10 @@ async function main() {
 
         if (metrics.scrollWidth > metrics.viewport || metrics.bodyWidth > metrics.viewport) {
           throw new Error(`${route.path} at ${viewport.width}px has horizontal overflow (${metrics.scrollWidth}px / ${metrics.bodyWidth}px).`);
+        }
+
+        if (!metrics.routeTransition || metrics.localRasterSources.some((src) => !src.endsWith('.webp'))) {
+          throw new Error(`Local raster assets or route transition are not optimized at ${viewport.width}px on ${route.path}.`);
         }
 
         if (route.name === 'home') {
