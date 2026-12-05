@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CaseStudyActions from '@/components/CaseStudyActions';
 import LiveProjectPreview from '@/components/LiveProjectPreview';
+import ProjectBrandFrame from '@/components/ProjectBrandFrame';
 import { getCaseStudy } from '@/lib/case-studies';
 import { projects } from '@/lib/portfolio-data';
 import { setJsonLd, setPageMetadata, SITE_URL } from '@/lib/seo';
@@ -150,10 +151,12 @@ export default function CaseStudyPage() {
           <div className={`container grid gap-10 lg:items-start ${theme.grid}`}>
           <div className={`overflow-hidden border border-t-4 border-[var(--case-line)] border-t-[var(--case-accent)] bg-[#0b2459] shadow-[0_24px_70px_rgba(0,5,30,.35)] ${theme.mediaOrder}`}>
             {study.media.map((media, index) => (
-              <figure key={media.label}>
+              <ProjectBrandFrame key={media.label} projectNumber={`0${index + 1}`} category={study.projectId.toUpperCase()} accent={theme.accent} label={`CASE STUDY / ${study.projectId.toUpperCase()}`}>
+              <figure>
                 {media.type === 'image' && media.src ? <img src={media.src} alt={media.alt} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" fetchPriority={index === 0 ? 'high' : 'auto'} sizes="(min-width: 1024px) 58vw, 100vw" className="aspect-[16/10] h-full w-full object-cover" /> : <div className="flex aspect-[16/10] items-center justify-center bg-white/[.04] text-white/45">الوسيط غير متوفر حاليًا</div>}
                 <figcaption className="flex items-center justify-between border-t border-white/10 px-5 py-3 text-xs text-white/50"><span>{media.label}</span><span className="font-latin text-[9px] font-bold tracking-[.12em] text-[var(--case-line)]">{study.projectId.toUpperCase()} / LIVE VIEW</span></figcaption>
               </figure>
+              </ProjectBrandFrame>
             ))}
           </div>
           <aside className={`border-r-2 border-[var(--case-accent)] pr-5 ${theme.asideOrder}`}>

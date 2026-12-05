@@ -1,6 +1,7 @@
 import { ArrowUpLeft, Check, FileCheck2, MoveUpLeft, Route } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import ServiceContactCard from '@/components/ServiceContactCard';
 
 export type ServiceCategoryKey = 'technology' | 'design';
 
@@ -144,6 +145,9 @@ export default function ServiceCategory({ category }: { category: ServiceCategor
                   </ul>
                 </article>
               ))}
+            </div>
+            <div className="mt-14">
+              <ServiceContactCard serviceTitle={config.title} accent={config.accent} />
             </div>
           </div>
         </section>

@@ -9,6 +9,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 const ServiceCategory = lazy(() => import("./pages/ServiceCategory"));
 const CaseStudyPage = lazy(() => import("./pages/CaseStudy"));
+const Brand = lazy(() => import("./pages/Brand"));
 
 function Router() {
   const fallback = <PageLoadingSkeleton fullScreen />;
@@ -17,6 +18,7 @@ function Router() {
       <Switch>
       <Route path="/" component={Home} />
       <Route path="/case-studies/:projectId" component={CaseStudyPage} />
+      <Route path="/identity" component={Brand} />
       <Route path="/services/technology">
         <ServiceCategory category="technology" />
       </Route>

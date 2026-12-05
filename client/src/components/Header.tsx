@@ -5,6 +5,7 @@ import { useTheme } from '@/contexts/ThemeContext';
 
 const navItems = [
   { label: 'البداية', href: '/#home', id: 'home' },
+  { label: 'الهوية', href: '/identity', id: 'identity' },
   { label: 'الخدمات', href: '/#services', id: 'services' },
   { label: 'أنواع المواقع', href: '/#website-types', id: 'website-types' },
   { label: 'الأعمال', href: '/#projects', id: 'projects' },

@@ -14,6 +14,8 @@ const viewports = [
 const routes = [
   { name: 'home', path: '/' },
   { name: 'bellabox-case-study', path: '/case-studies/bellabox' },
+  { name: 'brand', path: '/identity' },
+  { name: 'technology-service', path: '/services/technology' },
 ];
 
 let serverProcess;
@@ -70,7 +72,9 @@ async function main() {
 
         const importantImage = route.name === 'home'
           ? page.locator('.project-media__image').first()
-          : page.locator('.case-study-work img').first();
+          : route.name === 'bellabox-case-study'
+            ? page.locator('.case-study-work img').first()
+            : page.locator('img').first();
         if (await importantImage.count()) {
           await importantImage.scrollIntoViewIfNeeded();
           await page.waitForTimeout(250);
@@ -247,6 +251,22 @@ async function main() {
           await page.keyboard.press('Escape');
           if ((await builder.getAttribute('class'))?.includes('is-modal')) {
             throw new Error(`Escape did not close the modal at ${viewport.width}px.`);
+          }
+        }
+
+        if (route.name === 'technology-service') {
+          const contactCard = page.locator('#service-contact');
+          if (await contactCard.count() !== 1 || await contactCard.locator('textarea').count() !== 1) {
+            throw new Error(`Service contact card did not render at ${viewport.width}px.`);
+          }
+          const whatsapp = contactCard.locator('a').filter({ hasText: 'واتساب' });
+          if (await whatsapp.getAttribute('href')) {
+            throw new Error(`Service contact action should be disabled before completion at ${viewport.width}px.`);
+          }
+          await contactCard.locator('input').fill('عميل اختبار');
+          await contactCard.locator('textarea').fill('أحتاج تطوير واجهة متجر عربية قابلة للتوسع.');
+          if (!(await whatsapp.getAttribute('href'))?.includes('wa.me/')) {
+            throw new Error(`Service contact WhatsApp handoff did not activate at ${viewport.width}px.`);
           }
         }
 

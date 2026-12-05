@@ -2,6 +2,7 @@ import { useEffect, useRef, type CSSProperties, type PointerEvent as ReactPointe
 import { ArrowUpLeft, CheckCircle2, ExternalLink, Globe2 } from 'lucide-react';
 import { projects } from '@/lib/portfolio-data';
 import LiveProjectPreview from '@/components/LiveProjectPreview';
+import ProjectBrandFrame from '@/components/ProjectBrandFrame';
 
 const projectSignatures = {
   bellabox: {
@@ -119,20 +120,14 @@ export default function Projects() {
                   href={project.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`project-media case-window tilt-card group block overflow-hidden border border-white/16 bg-[#0b2459] shadow-[0_26px_70px_rgba(0,7,30,.42)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9] ${reverse ? 'lg:order-2' : ''}`}
+                  className={`case-window tilt-card group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#06bed9] ${reverse ? 'lg:order-2' : ''}`}
                   onPointerMove={handleTiltMove}
                   onPointerDown={handleTouchStart}
                   onPointerLeave={resetTilt}
                   onFocus={resetTilt}
                   aria-label={`فتح موقع ${project.arabicTitle}`}
                 >
-                  <div className="flex min-h-11 items-center justify-between border-b border-white/10 px-4 text-white/42">
-                    <span className="flex items-center gap-2 text-[10px] font-bold">
-                      <span className="h-2 w-2 rounded-full" style={{ backgroundColor: signature.line }} />
-                      LIVE EXPERIENCE
-                    </span>
-                    <span className="font-latin max-w-[62%] truncate text-[9px] sm:text-[10px]">{project.url.replace('https://', '')}</span>
-                  </div>
+                  <ProjectBrandFrame projectNumber={`0${index + 1}`} category={signature.label} accent={signature.line} label={`LIVE / ${project.url.replace('https://', '')}`} className="project-media">
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <img
                       src={project.image}
@@ -153,6 +148,7 @@ export default function Projects() {
                       </span>
                     </div>
                   </div>
+                  </ProjectBrandFrame>
                 </a>
 
                 <div className={`project-copy ${reverse ? 'lg:order-1' : ''}`}>
